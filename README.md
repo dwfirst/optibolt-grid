@@ -3,7 +3,7 @@
 **Decentralized road neural grid: tactile optical markers, autonomous 5 km patrol drone hubs, and cloud-independent edge reflex loops.**
 
 **Status:** System & Hardware Spec · TRL 1–2  
-**Author:** Dwane Kimbrough ($u)  
+**Author:** Dwane Kimbrough (dwfirst)  
 **Ecosystem:** Component of [COGNITIVE_HAVEN](https://github.com/dwfirst/COGNITIVE_HAVEN)
 
 ---
@@ -44,4 +44,4 @@ Conventional smart-road concepts rely on brittle cloud telemetry, high-wattage b
 
 ## License & Dual Licensing
 
-Copyright © 2026 **Dwane Kimbrough** ($u). Licensed under **CC BY-NC-SA 4.0** for non-commercial study and prototyping. Commercial deployment requires direct author engagement ($base).
+Copyright © 2026 **Dwane Kimbrough** (dwfirst). Licensed under **CC BY-NC-SA 4.0** for non-commercial study and prototyping. Commercial deployment requires direct author engagement (https://github.com/dwfirst).
